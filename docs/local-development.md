@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- Node.js 18+
+- Node.js 22.12+
 - A Hygraph project with posts (see `docs/hygraph-integration.md`)
 
 ## Setup
