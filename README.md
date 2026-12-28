@@ -6,7 +6,7 @@ Pages are pre-rendered at build time (SSG) from Hygraph content and served from 
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) >= 18
+- [Node.js](https://nodejs.org/) >= 22.12
 - A [Hygraph](https://hygraph.com/) account with a configured project
 
 ## Getting Started

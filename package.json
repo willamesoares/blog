@@ -14,10 +14,10 @@
     "marked": "^15.0.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.28.0"
+    "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
-    "@netlify/vite-plugin": "^1.0.0",
+    "@netlify/vite-plugin": "^3.2.0",
     "@tailwindcss/vite": "^4.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^18.3.12",
@@ -25,11 +25,16 @@
     "@vitejs/plugin-react": "^4.3.4",
     "dotenv": "^17.4.2",
     "tailwindcss": "^4.0.0",
-    "tsx": "^4.19.2",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.2",
-    "vite": "^6.0.5"
+    "vite": "^6.4.6"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12.0"
+  },
+  "overrides": {
+    "minimatch": "^11.0.28",
+    "tar": "^8.2.3",
+    "glob": "^15.0.17"
   }
 }
