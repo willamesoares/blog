@@ -16,7 +16,7 @@ Prerender script (scripts/prerender.ts)
     ├── Generates /index.html               (post list, filterable by tag)
     ├── Generates /post/[slug]/index.html   (one per post)
     ├── Generates /data/*.json              (static API for client navigation)
-    └── Generates /sitemap.xml              (home, posts, poems, playlists)
+    └── Generates /sitemap.xml              (home, posts, poems, playlists, AI Boredom)
     │
     ▼
 Netlify CDN
@@ -63,7 +63,8 @@ blog/
     ├── api/               GraphQL client + loader functions for client-side data fetching
     ├── components/        Reusable UI (Header, AppLayout, PostItem, Article, Tag, TagFilter, ...)
     ├── context/           React contexts — PageData (boot data + bootConsumed flag)
-    ├── pages/             Route components (Posts, Post, Poems, Playlists)
+    ├── data/              Hand-edited content (projects on /ai-boredom)
+    ├── pages/             Route components (Posts, Post, Poems, Playlists, AiBoredom)
     ├── styles/            Tailwind v4 entry + design tokens + highlight.js theme
     ├── types/             Shared TypeScript types (Post, Tag, GA events, ...)
     ├── utils/             Pure helpers (date, calculateReadTime, gtags)

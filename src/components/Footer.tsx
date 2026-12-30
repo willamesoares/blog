@@ -14,6 +14,10 @@ export default function Footer() {
         <Link to="/playlists" className="hover:text-brand transition-colors">
           Playlists
         </Link>
+        <span aria-hidden="true">&bull;</span>
+        <Link to="/ai-boredom" className="hover:text-brand transition-colors">
+          AI Boredom
+        </Link>
       </nav>
       <p className="mt-3">Built with an LLM. Words are still 100% from a human.</p>
       <p className="mt-3">
