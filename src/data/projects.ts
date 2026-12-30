@@ -17,18 +17,18 @@ export const projects: Project[] = [
     liveUrl: 'https://body-cast.themindhopper.com',
   },
   {
-    name: 'Flaguess',
-    description:
-      'A flag guessing game. Name the country behind each flag, use hints when you get stuck, and build streaks to score more.',
-    screenshot: '/projects/flaguess.webp',
-    liveUrl: 'https://flaguess.themindhopper.com',
-  },
-  {
     name: 'FE Prep Home',
     description:
       'Frontend interview questions and answers, drafted with AI, to read by topic or take as a quiz. Review them to learn and help the community at the same time.',
     screenshot: '/projects/fe-prep.webp',
     liveUrl: 'https://fe-prep.themindhopper.com',
     repoUrl: 'https://github.com/willamesoares/fe-prep-home',
+  },
+  {
+    name: 'Flaguess',
+    description:
+      'A flag guessing game. Name the country behind each flag, use hints when you get stuck, and build streaks to score more.',
+    screenshot: '/projects/flaguess.webp',
+    liveUrl: 'https://flaguess.themindhopper.com',
   },
 ]
