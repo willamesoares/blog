@@ -26,7 +26,7 @@ export const projects: Project[] = [
   {
     name: 'FE Prep Home',
     description:
-      'Frontend interview questions with answers, sorted by topic and difficulty. Read through them or quiz yourself on a random ten.',
+      'Frontend interview questions and answers, drafted with AI, to read by topic or take as a quiz. Review them to learn and help the community at the same time.',
     screenshot: '/projects/fe-prep.webp',
     liveUrl: 'https://fe-prep.themindhopper.com',
     repoUrl: 'https://github.com/willamesoares/fe-prep-home',
