@@ -201,6 +201,13 @@ async function prerender() {
   );
   console.log("  Written: /playlists/index.html");
 
+  // AI Boredom's content lives in src/data/projects.ts, so there is no boot data.
+  writeHtml(
+    path.join(distClient, "ai-boredom/index.html"),
+    buildHtml(template, render("/ai-boredom", {}), {}),
+  );
+  console.log("  Written: /ai-boredom/index.html");
+
   // Fetch and render each individual post under /post/:slug
   const allSlugs = postsData.posts.map((p: any) => p.slug);
 
@@ -232,11 +239,12 @@ async function prerender() {
     })),
     { loc: "/poems" },
     { loc: "/playlists" },
+    { loc: "/ai-boredom" },
   ]);
   fs.writeFileSync(path.join(distClient, "sitemap.xml"), sitemap, "utf-8");
   console.log("  Written: /sitemap.xml");
 
-  console.log(`\nPrerender complete. ${allSlugs.length + 3} pages generated.`);
+  console.log(`\nPrerender complete. ${allSlugs.length + 4} pages generated.`);
 }
 
 prerender().catch((err) => {

@@ -18,6 +18,11 @@ A reference for anyone making code changes to the blog. Read [`overview.md`](./o
 
 If you skip step 3, the route still works as an SPA — the user just won't get prerendered HTML on the first request.
 
+## Adding a project to AI Boredom
+
+1. Save a 1200x750 WebP screenshot in `public/projects/`.
+2. Add an entry to `src/data/projects.ts`. Set `repoUrl` only if the repository is public.
+
 ## Adding or changing a Hygraph field
 
 GraphQL queries are duplicated by design: `scripts/prerender.ts` runs in Node at build time, and `src/api/cms.ts` runs in the browser. Both need to know about new fields.
