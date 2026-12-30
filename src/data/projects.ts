@@ -4,7 +4,7 @@ export const projects: Project[] = [
   {
     name: 'LLMate',
     description:
-      'A self-hosted chat for 19 free-tier AI models from Gemini, Groq and Cloudflare. You deploy your own copy, and an access token keeps everyone else out.',
+      'A self-hosted chat for free-tier AI models from Gemini, Groq and Cloudflare. You deploy your own copy, and an access token keeps everyone else out.',
     screenshot: '/projects/llmate.webp',
     liveUrl: 'https://llmate.themindhopper.com',
     repoUrl: 'https://github.com/willamesoares/llmate',
